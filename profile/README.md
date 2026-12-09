@@ -60,6 +60,10 @@ Native Windows Utilities · Android Applications · Local-First Privacy · Bilin
 
 ## Documentation, Licensing & Support
 
+- **Organization Repositories:**
+  - [insight-windows-releases](https://github.com/InsightSoftwareHub/insight-windows-releases) — Official Windows release index & SHA-256 checksums
+  - [insight-android-releases](https://github.com/InsightSoftwareHub/insight-android-releases) — Official signed Android APK releases & checksums
+  - [insight-documentation](https://github.com/InsightSoftwareHub/insight-documentation) — User guides, installation & support docs
 - **Official Website:** [https://software.insight-ye.com/](https://software.insight-ye.com/) ([النسخة العربية](https://software.insight-ye.com/ar))
 - **Licensing & Activation:** Software licensing, perpetual offline activation, and pricing details are managed exclusively through the official website ([Pricing](https://software.insight-ye.com/pricing) · [Verify License](https://software.insight-ye.com/verify-license)).
 - **Technical Support & Inquiries:** [info@insight-ye.com](mailto:info@insight-ye.com) · [Contact Form](https://software.insight-ye.com/contact)
