@@ -10,10 +10,10 @@ Native Windows Utilities · Android Applications · Local-First Privacy · Bilin
 
 [![Official Website](https://img.shields.io/badge/Website-software.insight--ye.com-10463D?style=flat-square)](https://software.insight-ye.com/)
 [![Arabic Portal](https://img.shields.io/badge/العربية-بوابة_البرامج-0c2f29?style=flat-square)](https://software.insight-ye.com/ar)
-[![Android Apps](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)](https://software.insight-ye.com/android)
+[![Android Apps](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/InsightSoftwareHub/insight-android-releases)
 [![Parent Org](https://img.shields.io/badge/Parent-INSIGHT_Research_&_Consulting-1e293b?style=flat-square)](https://www.insight-ye.com/)
 
-[Official Website](https://software.insight-ye.com/) · [Windows Catalog](https://software.insight-ye.com/software) · [Android Apps](https://software.insight-ye.com/android) · [Arabic / العربية](https://software.insight-ye.com/ar) · [Support](mailto:info@insight-ye.com)
+[Official Website](https://software.insight-ye.com/) · [Windows Catalog](https://software.insight-ye.com/software) · [Android Apps](https://github.com/InsightSoftwareHub/insight-android-releases) · [Arabic / العربية](https://software.insight-ye.com/ar) · [Support](mailto:info@insight-ye.com)
 
 </div>
 
@@ -39,7 +39,7 @@ Native Windows Utilities · Android Applications · Local-First Privacy · Bilin
 | <img src="https://raw.githubusercontent.com/InsightSoftwareHub/.github/main/assets/icons/insight-data-recovery.png" width="28" alt="Data Recovery" /> | **Insight Data Recovery** | `v2.0.0` | Freeware | Stable | [Product Page](https://software.insight-ye.com/software/insight-data-recovery) · [Release](https://github.com/alarifi/insight-data-recovery/releases/tag/v2.0.0) |
 | <img src="https://raw.githubusercontent.com/InsightSoftwareHub/.github/main/assets/icons/insight-screen-recorder.png" width="28" alt="Screen Recorder" /> | **Insight Screen Recorder** | `v1.6.4` | Freeware | Pre-release | [Product Page](https://software.insight-ye.com/software/insight-screen-recorder) · [Release](https://github.com/alarifi/Insight-Screen-Recorder/releases/tag/v1.6.4) |
 | <img src="https://raw.githubusercontent.com/InsightSoftwareHub/.github/main/assets/icons/insight-hotkey.png" width="28" alt="Hot Key" /> | **Insight Hot Key** | `v1.0.0` | Freeware | Stable | [Product Page](https://software.insight-ye.com/software/insight-hotkey) · [Release](https://github.com/alarifi/Insight-Hot-Key/releases/tag/v1.0.0) |
-| <img src="https://raw.githubusercontent.com/InsightSoftwareHub/.github/main/assets/icons/insight-font-suite.png" width="28" alt="Font Suite" /> | **Insight Font Suite** | `v2.0.0 / Core v2.1.0` | Freeware | v2.0.0 Suspended (Core Ready) | [Product Page](https://software.insight-ye.com/software/insight-font-suite) |
+| <img src="https://raw.githubusercontent.com/InsightSoftwareHub/.github/main/assets/icons/insight-font-suite.png" width="28" alt="Font Suite" /> | **Insight Font Suite** | `v2.0.0 / Core v2.1.0` | Freeware | v2.0.0 Suspended (Core QA Pending) | [Product Page](https://software.insight-ye.com/software/insight-font-suite) |
 
 > Browse the complete Windows portfolio on [**software.insight-ye.com/software**](https://software.insight-ye.com/software) for verified SHA-256 checksums, system requirements, and licensing details.
 
@@ -65,7 +65,7 @@ Native Windows Utilities · Android Applications · Local-First Privacy · Bilin
   - [insight-android-releases](https://github.com/InsightSoftwareHub/insight-android-releases) — Official signed Android APK releases & checksums
   - [insight-documentation](https://github.com/InsightSoftwareHub/insight-documentation) — User guides, installation & support docs
 - **Official Website:** [https://software.insight-ye.com/](https://software.insight-ye.com/) ([النسخة العربية](https://software.insight-ye.com/ar))
-- **Licensing & Activation:** Software licensing, perpetual offline activation, and pricing details are managed exclusively through the official website ([Pricing](https://software.insight-ye.com/pricing) · [Verify License](https://software.insight-ye.com/verify-license)).
+- **Licensing & Activation:** Software licensing, activation instructions, and pricing details are available through the official website ([Pricing](https://software.insight-ye.com/pricing) · [Verify License](https://software.insight-ye.com/verify-license)).
 - **Technical Support & Inquiries:** [info@insight-ye.com](mailto:info@insight-ye.com) · [Contact Form](https://software.insight-ye.com/contact)
 - **Parent Organization:** [**INSIGHT Research & Consulting**](https://www.insight-ye.com/)
 - **Founder:** [**Hamoud Al-Arifi**](https://github.com/alarifi)
